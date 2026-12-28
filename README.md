@@ -1,111 +1,85 @@
-<h1 align="center">Hi, I'm César Cerezo Escobar <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=Software+Engineer;Data+Analytics;Cybersecurity;Always+learning+new+things"></a>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=140&text=C%C3%89SAR%20CEREZO%20ESCOBAR&fontColor=00FF41&fontSize=38&desc=root%40cesar%3A~%23%20access%20granted&descAlignY=75&descSize=16&stroke=00FF41&strokeWidth=2" alt="César Cerezo Escobar" width="100%">
 </p>
 
-
-</p>
-
-	
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
-
-<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture> 
-
-<br>
-
-
-- :mortar_board: Degree in `Software Engineering`.
-- :nerd_face: Passionate about `new technologies` (Cybersecurity, Data Analytics).
-- :books: Exploring `Computer Science` fields.
-- :briefcase: Exp. in `own business` (ops, customer service).
-- :handshake: Open to `job opportunities`.
-- :chart_with_upwards_trend: Interest in `Economics`, `Politics`,`cryptocurrencies` and `gym`💪.
-
-</p>
-
-<br>
-
-## 🛠️ My Skills
-
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Programming_Languages.gif?raw=true" width = 50px>  </picture> Programming languages
-
-<p align="center"> 
-  &emsp;
-  <a href="https://www.w3schools.com/cpp/" target="_blank"> 
-    <img alt="C++" src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  </a> 
-  &emsp;
-   <a href="https://www.python.org" target="_blank">
-    <img alt="Python" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-  </a>
-</p>
-
-### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Front_End.gif?raw=true" width = 50px>  </picture> Software & Tools
-<p align="center"> 
-  &emsp; 
-  <a href="https://www.w3.org/html/" target="_blank"> 
-   <img alt="HTML" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-  </a>   
-  &emsp;
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img alt="CSS" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
-  </a> 
-  &emsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
-     <img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-   </a>
-   &emsp;
-    <a href="#"><img alt="Git" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Power Bi" src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"></a>
-  &emsp;
-    <a href="#"><img alt="Mysql" src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="chatgpt" src="https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="trello" src="https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Mongo db" img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"></a>
-  &emsp;
-   <a href="#"><img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/></a>
-  &emsp;
-   <a href="#"><img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white"/></a>
-</p>
-
-
- ### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/IDEs.gif?raw=true" width = 50px>  </picture> IDEs
- 
 <p align="center">
-  &emsp;
-    <a href="#"><img alt="Jupiter" src="https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img alt="Sublime text" src="https://img.shields.io/badge/sublime_text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=important" /></a>
-  &emsp;
-    <a href="#"><img alt="Visual studio code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" /></a>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=00FF41&center=true&vCenter=true&width=650&lines=%24+whoami;Software+Engineer;Cybersecurity+%26+AI;MSc+Student+%7C+IoT+%26+Digital+Transformation;Data+Analytics;Always+learning+new+things_" alt="whoami">
 </p>
 
+## 🕵️ `cat about_me.txt`
 
- ### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/OS.gif?raw=true" width = 50px>  </picture> Operating Systems
- 
+```yaml
+user:       César Cerezo Escobar
+role:       Software Engineer
+education:
+  - Degree in Software Engineering
+  - "Master's in Software Development @ University of Granada (in progress)"
+  - "Specialization: IoT Engineering & Digital Transformation"
+interests:  [Cybersecurity, AI, Economics, Cryptocurrencies, Gym 💪]
+status:     "🟢 Open to job opportunities"
+```
+
+## 🛡️ `ls ./arsenal/pentesting`
+
 <p align="center">
-  &emsp;
-    <a href="#"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
-  &emsp;
-    <a href="#"><img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
-  &emsp;
-    <a href="#"><img src="https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=F0F0F0"></a>
+  <img alt="Burp Suite" src="https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=00FF41">
+  <img alt="Caido" src="https://img.shields.io/badge/Caido-0D1117?style=for-the-badge">
+  <img alt="Nmap" src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge">
+  <img alt="SQLMap" src="https://img.shields.io/badge/SQLMap-0D1117?style=for-the-badge">
+  <img alt="Gobuster" src="https://img.shields.io/badge/Gobuster-0D1117?style=for-the-badge&logo=go&logoColor=00FF41">
+  <img alt="FFUF" src="https://img.shields.io/badge/FFUF-0D1117?style=for-the-badge&logo=gnometerminal&logoColor=00FF41">
+  <img alt="Metasploit" src="https://img.shields.io/badge/Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=00FF41">
+  <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00FF41">
 </p>
 
+## 💻 `ls ./languages ./tools`
 
-</br></br>
-	
-## 🐍 A Snake Eating my Contributions Graph
-	
+<p align="center">
+  <img alt="C++" src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00FF41">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00FF41">
+  <img alt="Git" src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00FF41">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF41">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00FF41">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00FF41">
+  <img alt="Trello" src="https://img.shields.io/badge/Trello-0D1117?style=for-the-badge&logo=trello&logoColor=00FF41">
+  <img alt="Microsoft Office" src="https://img.shields.io/badge/Microsoft_Office-0D1117?style=for-the-badge">
+</p>
+
+## 🤖 `ls ./ai`
+
+<p align="center">
+  <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-0D1117?style=for-the-badge&logo=gnubash&logoColor=00FF41">
+  <img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-0D1117?style=for-the-badge&logo=google&logoColor=00FF41">
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-0D1117?style=for-the-badge&logo=anthropic&logoColor=00FF41">
+  <img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-0D1117?style=for-the-badge">
+</p>
+
+## 📡 `ls /dev/iot`
+
+<p align="center">
+  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-0D1117?style=for-the-badge&logo=arduino&logoColor=00FF41">
+  <img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry_Pi-0D1117?style=for-the-badge&logo=raspberrypi&logoColor=00FF41">
+  <img alt="ESP32" src="https://img.shields.io/badge/ESP32-0D1117?style=for-the-badge&logo=espressif&logoColor=00FF41">
+  <img alt="MQTT" src="https://img.shields.io/badge/MQTT-0D1117?style=for-the-badge&logo=mqtt&logoColor=00FF41">
+  <img alt="Node-RED" src="https://img.shields.io/badge/Node--RED-0D1117?style=for-the-badge&logo=nodered&logoColor=00FF41">
+</p>
+
+## ⚙️ `uname -a`
+
+<p align="center">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00FF41">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-0D1117?style=for-the-badge">
+  <img alt="macOS" src="https://img.shields.io/badge/macOS-0D1117?style=for-the-badge&logo=apple&logoColor=00FF41">
+  <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge">
+  <img alt="Sublime Text" src="https://img.shields.io/badge/Sublime_Text-0D1117?style=for-the-badge&logo=sublimetext&logoColor=00FF41">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=00FF41">
+</p>
+
+## 🐍 `./snake --eat contributions`
+
 <p align = "center">
 	<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
 </p>
 
+<p align="center"><code>[+] Connection closed. Stay curious, stay ethical.</code></p>
 
